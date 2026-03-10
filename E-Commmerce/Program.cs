@@ -4,6 +4,7 @@ using E_Commmerce.IReposatory.RepositoryModels;
 using E_Commmerce.Models;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
+using Pomelo.EntityFrameworkCore.MySql.Storage.Internal;
 
 namespace E_Commmerce
 {
@@ -12,11 +13,19 @@ namespace E_Commmerce
         public static void Main(string[] args)
         {
             var builder = WebApplication.CreateBuilder(args);
-
+ 
             // Add services to the container.
             builder.Services.AddControllersWithViews();
             builder.Services.AddDbContext<ApplicationDbcontext>(options =>
-                           options.UseSqlServer(builder.Configuration.GetConnectionString("DB")));
+            options.UseSqlServer(builder.Configuration.GetConnectionString("DB")));
+
+
+            /*var connectionString = builder.Configuration.GetConnectionString("DB");
+
+            builder.Services.AddDbContext<ApplicationDbcontext>(options =>
+                options.UseMySql(connectionString,
+                    ServerVersion.AutoDetect(connectionString)
+                ));*/
 
 
 
@@ -51,6 +60,37 @@ namespace E_Commmerce
             app.MapControllerRoute(
                 name: "default",
                 pattern: "{controller=Category}/{action=UserIndex}/{id?}");
+
+            // CREATE ADMIN ROLE + USER
+            using (var scope = app.Services.CreateScope())
+            {
+                var services = scope.ServiceProvider;
+                var userManager = services.GetRequiredService<UserManager<ApplicationUser>>();
+                var roleManager = services.GetRequiredService<RoleManager<IdentityRole>>();
+
+                // Create Admin role if not exists
+                if (!roleManager.RoleExistsAsync("Admin").Result)
+                {
+                    roleManager.CreateAsync(new IdentityRole("Admin")).Wait();
+                }
+
+                // Create Admin user if not exists
+                var adminEmail = "admin@gmail.com";
+                var adminUser = userManager.FindByEmailAsync(adminEmail).Result;
+
+                if (adminUser == null)
+                {
+                    var user = new ApplicationUser
+                    {
+                        UserName = adminEmail,
+                        Email = adminEmail,
+                        EmailConfirmed = true
+                    };
+
+                    userManager.CreateAsync(user, "Admin123!").Wait();
+                    userManager.AddToRoleAsync(user, "Admin").Wait();
+                }
+            }
 
             app.Run();
         }

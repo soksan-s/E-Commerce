@@ -20,3 +20,96 @@ html {
 body {
   margin-bottom: 60px;
 }
+
+/* Navbar modern style */
+
+.modern-navbar {
+    padding: 10px 20px;
+    transition: all 0.3s ease;
+}
+
+/* nav link style */
+.modern-link {
+    font-weight: 500;
+    margin: 0 5px;
+    border-radius: 8px;
+    padding: 8px 14px !important;
+    transition: all 0.25s ease;
+}
+
+    /* hover effect */
+    .modern-link:hover {
+        background-color: #f3f4f6;
+        color: #0d6efd !important;
+        transform: translateY(-2px);
+    }
+
+    /* active click effect */
+    .modern-link:active {
+        transform: scale(0.95);
+    }
+
+/* profile image hover */
+.navbar img {
+    transition: transform 0.25s ease;
+}
+
+    .navbar img:hover {
+        transform: scale(1.15);
+    }
+
+/* brand hover */
+.navbar-brand img {
+    transition: transform 0.25s ease;
+}
+
+.navbar-brand:hover img {
+    transform: rotate(-10deg) scale(1.1);
+}
+
+/* Center login page */
+
+.login-container {
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* login card */
+
+.login-card {
+    width: 100%;
+    max-width: 420px;
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* modern input */
+
+.modern-input {
+    border-radius: 8px;
+    padding: 10px;
+    transition: all 0.2s ease;
+}
+
+    .modern-input:focus {
+        box-shadow: 0 0 0 3px rgba(13,110,253,0.15);
+        border-color: #0d6efd;
+    }
+
+/* login button */
+
+.modern-btn {
+    padding: 10px;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+    .modern-btn:hover {
+        transform: translateY(-1px);
+        box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+    }

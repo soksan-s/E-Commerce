@@ -1,6 +1,6 @@
 ﻿using E_Commmerce.Helper;
 using E_Commmerce.IReposatory;
-using E_Commmerce.Migrations;
+/*using E_Commmerce.Migrations;*/
 using E_Commmerce.Models;
 using E_Commmerce.ViewModels;
 using Microsoft.AspNetCore.Authorization;
@@ -203,8 +203,5 @@ namespace E_Commmerce.Controllers
             return View(categoryViews);
         }
 
-
-        
-        
     }
 }

@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\E-Commmerce.csproj": {}
+    "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\E-Commmerce.csproj": {}
   },
   "projects": {
-    "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\E-Commmerce.csproj": {
+    "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\E-Commmerce.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\E-Commmerce.csproj",
+        "projectUniqueName": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\E-Commmerce.csproj",
         "projectName": "E-Commmerce",
-        "projectPath": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\E-Commmerce.csproj",
-        "packagesPath": "C:\\Users\\Eng-Couc\\.nuget\\packages\\",
-        "outputPath": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\obj\\",
+        "projectPath": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\E-Commmerce.csproj",
+        "packagesPath": "C:\\Users\\SOEUM SAVY\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\Eng-Couc\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\SOEUM SAVY\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
@@ -47,6 +47,10 @@
             "Microsoft.VisualStudio.Web.CodeGeneration.Design": {
               "target": "Package",
               "version": "[7.0.9, )"
+            },
+            "Pomelo.EntityFrameworkCore.MySql": {
+              "target": "Package",
+              "version": "[7.0.0, )"
             },
             "microsoft.entityframeworkcore": {
               "target": "Package",
@@ -82,7 +86,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.401\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.400\\RuntimeIdentifierGraph.json"
         }
       }
     }

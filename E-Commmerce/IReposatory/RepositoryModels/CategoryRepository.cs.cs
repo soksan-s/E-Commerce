@@ -15,7 +15,9 @@ public class CategoryRepository : ICategoryRepository
         _dbcontext = dbcontext;
     }
 
-    public IEnumerable<Category>? GetAll => _dbcontext.Categories.Include(c => c.Products).ToList();
+    /*public IEnumerable<Category>? GetAll => _dbcontext.Categories.Include(c => c.Products).ToList();*/
+
+    public IQueryable<Category> GetAll => _dbcontext.Categories.AsNoTracking();
 
     public void Add(Category entity)
     {

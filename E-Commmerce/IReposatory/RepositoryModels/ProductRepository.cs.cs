@@ -13,7 +13,8 @@ namespace E_Commmerce.IReposatory.RepositoryModels
             _dbcontext = dbcontext;
         }
 
-        public IEnumerable<Product>? GetAll => _dbcontext.Products.Include(p=>p.Category).ToList();
+        /* public IEnumerable<Product>? GetAll => _dbcontext.Products.Include(p=>p.Category).ToList();*/
+        public IQueryable<Product> GetAll => _dbcontext.Products.AsNoTracking();
 
         public void Add(Product entity)
         {

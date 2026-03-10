@@ -28,9 +28,11 @@ namespace E_Commmerce.ViewModels
         [Display(Name = "Category")]
 
 
-        public int? CategoryId { get; set; }
+        public int? CategoryId { get; set; }    
 
         public UpdateImageViewModel? ImageViewModel { get; set; }
+
+        public IFormFile? Image { get; set; }
 
     }
 }

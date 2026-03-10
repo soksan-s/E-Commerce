@@ -1,9 +1,10 @@
 ﻿@model ProductViewModel
 
 @{
-    ViewData["Title"] = "Product Details";
+    @*ViewData["Title"] = "Product Details";*@
+    Layout = null;
 }
-
+    
 <div class="card-group">
     <div class="card-img">
         <img src="/ProductImages/@Model.ImageViewModel.ImageName" width="200px" />

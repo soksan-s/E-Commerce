@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "OrH74j8TFgFmbK0kbp4VD44l9JdstD5dbWem7u2j3Io=",
+  "Hash": "arbVIcJW+uBKER2bkuP/t0qZsvD1aUATthGhjrG24TI=",
   "Source": "E-Commmerce",
   "BasePath": "_content/E-Commmerce",
   "Mode": "Default",
@@ -10,17 +10,17 @@
     {
       "Name": "E-Commmerce\\wwwroot",
       "Source": "E-Commmerce",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "Pattern": "**"
     }
   ],
   "Assets": [
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\obj\\Debug\\net7.0\\scopedcss\\bundle\\E-Commmerce.styles.css",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\obj\\Debug\\net7.0\\scopedcss\\bundle\\E-Commmerce.styles.css",
       "SourceId": "E-Commmerce",
       "SourceType": "Computed",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\obj\\Debug\\net7.0\\scopedcss\\bundle\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\obj\\Debug\\net7.0\\scopedcss\\bundle\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "E-Commmerce.styles.css",
       "AssetKind": "All",
@@ -31,13 +31,13 @@
       "AssetTraitValue": "ApplicationBundle",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\obj\\Debug\\net7.0\\scopedcss\\bundle\\E-Commmerce.styles.css"
+      "OriginalItemSpec": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\obj\\Debug\\net7.0\\scopedcss\\bundle\\E-Commmerce.styles.css"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\obj\\Debug\\net7.0\\scopedcss\\projectbundle\\E-Commmerce.bundle.scp.css",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\obj\\Debug\\net7.0\\scopedcss\\projectbundle\\E-Commmerce.bundle.scp.css",
       "SourceId": "E-Commmerce",
       "SourceType": "Computed",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\obj\\Debug\\net7.0\\scopedcss\\projectbundle\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\obj\\Debug\\net7.0\\scopedcss\\projectbundle\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "E-Commmerce.bundle.scp.css",
       "AssetKind": "All",
@@ -48,13 +48,13 @@
       "AssetTraitValue": "ProjectBundle",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\obj\\Debug\\net7.0\\scopedcss\\projectbundle\\E-Commmerce.bundle.scp.css"
+      "OriginalItemSpec": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\obj\\Debug\\net7.0\\scopedcss\\projectbundle\\E-Commmerce.bundle.scp.css"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\CategoryImages\\Defualt.png",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\CategoryImages\\Defualt.png",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "CategoryImages/Defualt.png",
       "AssetKind": "All",
@@ -68,10 +68,10 @@
       "OriginalItemSpec": "wwwroot\\CategoryImages\\Defualt.png"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\CategoryImages\\General-Purpose-Application-Software.jpg",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\CategoryImages\\General-Purpose-Application-Software.jpg",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "CategoryImages/General-Purpose-Application-Software.jpg",
       "AssetKind": "All",
@@ -85,10 +85,10 @@
       "OriginalItemSpec": "wwwroot\\CategoryImages\\General-Purpose-Application-Software.jpg"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\CategoryImages\\images.jpeg",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\CategoryImages\\images.jpeg",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "CategoryImages/images.jpeg",
       "AssetKind": "All",
@@ -102,10 +102,10 @@
       "OriginalItemSpec": "wwwroot\\CategoryImages\\images.jpeg"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\CategoryImages\\old-books-436498_1920.jpg",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\CategoryImages\\old-books-436498_1920.jpg",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "CategoryImages/old-books-436498_1920.jpg",
       "AssetKind": "All",
@@ -119,10 +119,10 @@
       "OriginalItemSpec": "wwwroot\\CategoryImages\\old-books-436498_1920.jpg"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\CategoryImages\\pexels-harsch-shivam-2007647.jpg",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\CategoryImages\\pexels-harsch-shivam-2007647.jpg",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "CategoryImages/pexels-harsch-shivam-2007647.jpg",
       "AssetKind": "All",
@@ -136,10 +136,10 @@
       "OriginalItemSpec": "wwwroot\\CategoryImages\\pexels-harsch-shivam-2007647.jpg"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\CategoryImages\\photo_9804de1e-a58e-451d-a950-cf1cc1b85b82.jpg",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\CategoryImages\\photo_9804de1e-a58e-451d-a950-cf1cc1b85b82.jpg",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "CategoryImages/photo_9804de1e-a58e-451d-a950-cf1cc1b85b82.jpg",
       "AssetKind": "All",
@@ -153,10 +153,10 @@
       "OriginalItemSpec": "wwwroot\\CategoryImages\\photo_9804de1e-a58e-451d-a950-cf1cc1b85b82.jpg"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\CategoryImages\\product-default.png",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\CategoryImages\\product-default.png",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "CategoryImages/product-default.png",
       "AssetKind": "All",
@@ -170,10 +170,10 @@
       "OriginalItemSpec": "wwwroot\\CategoryImages\\product-default.png"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\CategoryImages\\shopping-bag.png",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\CategoryImages\\shopping-bag.png",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "CategoryImages/shopping-bag.png",
       "AssetKind": "All",
@@ -187,10 +187,10 @@
       "OriginalItemSpec": "wwwroot\\CategoryImages\\shopping-bag.png"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\CategoryImages\\shopping-cart.png",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\CategoryImages\\shopping-cart.png",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "CategoryImages/shopping-cart.png",
       "AssetKind": "All",
@@ -204,10 +204,10 @@
       "OriginalItemSpec": "wwwroot\\CategoryImages\\shopping-cart.png"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\CategoryImages\\tom-hermans-9BoqXzEeQqM-unsplash.jpg",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\CategoryImages\\tom-hermans-9BoqXzEeQqM-unsplash.jpg",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "CategoryImages/tom-hermans-9BoqXzEeQqM-unsplash.jpg",
       "AssetKind": "All",
@@ -221,10 +221,10 @@
       "OriginalItemSpec": "wwwroot\\CategoryImages\\tom-hermans-9BoqXzEeQqM-unsplash.jpg"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\CategoryImages\\VF-Best-Accessories-2022-Lead.jpg",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\CategoryImages\\VF-Best-Accessories-2022-Lead.jpg",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "CategoryImages/VF-Best-Accessories-2022-Lead.jpg",
       "AssetKind": "All",
@@ -238,10 +238,10 @@
       "OriginalItemSpec": "wwwroot\\CategoryImages\\VF-Best-Accessories-2022-Lead.jpg"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\CategoryImages\\wallpaperflare.com_wallpaper.jpg",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\CategoryImages\\wallpaperflare.com_wallpaper.jpg",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "CategoryImages/wallpaperflare.com_wallpaper.jpg",
       "AssetKind": "All",
@@ -255,10 +255,10 @@
       "OriginalItemSpec": "wwwroot\\CategoryImages\\wallpaperflare.com_wallpaper.jpg"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\CategoryImages\\XCM_Manual_1346198_1765818_Egypt_1336653_SR_EG_DBSingle_PersonalCare_1x_3953512_379x304_en_AE._SY304_CB662811665_.jpg",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\CategoryImages\\XCM_Manual_1346198_1765818_Egypt_1336653_SR_EG_DBSingle_PersonalCare_1x_3953512_379x304_en_AE._SY304_CB662811665_.jpg",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "CategoryImages/XCM_Manual_1346198_1765818_Egypt_1336653_SR_EG_DBSingle_PersonalCare_1x_3953512_379x304_en_AE._SY304_CB662811665_.jpg",
       "AssetKind": "All",
@@ -272,10 +272,10 @@
       "OriginalItemSpec": "wwwroot\\CategoryImages\\XCM_Manual_1346198_1765818_Egypt_1336653_SR_EG_DBSingle_PersonalCare_1x_3953512_379x304_en_AE._SY304_CB662811665_.jpg"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\CategoryImages\\XCM_Manual_1362703_EG_GW_DC_3P_Coupon_260x260_EN_f6f240b3-eaf0-44ac-9d5a-4224d1997ac2._SY304_CB640766244_.jpg",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\CategoryImages\\XCM_Manual_1362703_EG_GW_DC_3P_Coupon_260x260_EN_f6f240b3-eaf0-44ac-9d5a-4224d1997ac2._SY304_CB640766244_.jpg",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "CategoryImages/XCM_Manual_1362703_EG_GW_DC_3P_Coupon_260x260_EN_f6f240b3-eaf0-44ac-9d5a-4224d1997ac2._SY304_CB640766244_.jpg",
       "AssetKind": "All",
@@ -289,10 +289,10 @@
       "OriginalItemSpec": "wwwroot\\CategoryImages\\XCM_Manual_1362703_EG_GW_DC_3P_Coupon_260x260_EN_f6f240b3-eaf0-44ac-9d5a-4224d1997ac2._SY304_CB640766244_.jpg"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\CategoryImages\\XCM_Manual_1466738_4981387_379x304_1X._SY304_CB609258982_.jpg",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\CategoryImages\\XCM_Manual_1466738_4981387_379x304_1X._SY304_CB609258982_.jpg",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "CategoryImages/XCM_Manual_1466738_4981387_379x304_1X._SY304_CB609258982_.jpg",
       "AssetKind": "All",
@@ -306,10 +306,10 @@
       "OriginalItemSpec": "wwwroot\\CategoryImages\\XCM_Manual_1466738_4981387_379x304_1X._SY304_CB609258982_.jpg"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\CategoryImages\\XCM_Manual_1466755_4982783_379x304_1X._SY304_CB609289554_.jpg",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\CategoryImages\\XCM_Manual_1466755_4982783_379x304_1X._SY304_CB609289554_.jpg",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "CategoryImages/XCM_Manual_1466755_4982783_379x304_1X._SY304_CB609289554_.jpg",
       "AssetKind": "All",
@@ -323,10 +323,10 @@
       "OriginalItemSpec": "wwwroot\\CategoryImages\\XCM_Manual_1466755_4982783_379x304_1X._SY304_CB609289554_.jpg"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\CategoryImages\\XCM_Manual_1467579_4993637_379x304_1X._SY304_CB609791102_.jpg",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\CategoryImages\\XCM_Manual_1467579_4993637_379x304_1X._SY304_CB609791102_.jpg",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "CategoryImages/XCM_Manual_1467579_4993637_379x304_1X._SY304_CB609791102_.jpg",
       "AssetKind": "All",
@@ -340,10 +340,10 @@
       "OriginalItemSpec": "wwwroot\\CategoryImages\\XCM_Manual_1467579_4993637_379x304_1X._SY304_CB609791102_.jpg"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\CategoryImages\\XCM_Manual_1624674_5856194_379x304_1X._SY304_CB596011805_.jpg",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\CategoryImages\\XCM_Manual_1624674_5856194_379x304_1X._SY304_CB596011805_.jpg",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "CategoryImages/XCM_Manual_1624674_5856194_379x304_1X._SY304_CB596011805_.jpg",
       "AssetKind": "All",
@@ -357,10 +357,10 @@
       "OriginalItemSpec": "wwwroot\\CategoryImages\\XCM_Manual_1624674_5856194_379x304_1X._SY304_CB596011805_.jpg"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\css\\site.css",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\css\\site.css",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "css/site.css",
       "AssetKind": "All",
@@ -374,10 +374,10 @@
       "OriginalItemSpec": "wwwroot\\css\\site.css"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\favicon.ico",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\favicon.ico",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "favicon.ico",
       "AssetKind": "All",
@@ -391,10 +391,10 @@
       "OriginalItemSpec": "wwwroot\\favicon.ico"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\js\\site.js",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\js\\site.js",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "js/site.js",
       "AssetKind": "All",
@@ -408,10 +408,10 @@
       "OriginalItemSpec": "wwwroot\\js\\site.js"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.css",
       "AssetKind": "All",
@@ -425,10 +425,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.css.map",
       "AssetKind": "All",
@@ -442,10 +442,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.min.css",
       "AssetKind": "All",
@@ -459,10 +459,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.min.css.map",
       "AssetKind": "All",
@@ -476,10 +476,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.rtl.css",
       "AssetKind": "All",
@@ -493,10 +493,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.rtl.css.map",
       "AssetKind": "All",
@@ -510,10 +510,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.rtl.min.css",
       "AssetKind": "All",
@@ -527,10 +527,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.rtl.min.css.map",
       "AssetKind": "All",
@@ -544,10 +544,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.css",
       "AssetKind": "All",
@@ -561,10 +561,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.css.map",
       "AssetKind": "All",
@@ -578,10 +578,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.min.css",
       "AssetKind": "All",
@@ -595,10 +595,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.min.css.map",
       "AssetKind": "All",
@@ -612,10 +612,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.rtl.css",
       "AssetKind": "All",
@@ -629,10 +629,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.rtl.css.map",
       "AssetKind": "All",
@@ -646,10 +646,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css",
       "AssetKind": "All",
@@ -663,10 +663,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css.map",
       "AssetKind": "All",
@@ -680,10 +680,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.css",
       "AssetKind": "All",
@@ -697,10 +697,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.css.map",
       "AssetKind": "All",
@@ -714,10 +714,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.min.css",
       "AssetKind": "All",
@@ -731,10 +731,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.min.css.map",
       "AssetKind": "All",
@@ -748,10 +748,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.rtl.css",
       "AssetKind": "All",
@@ -765,10 +765,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.rtl.css.map",
       "AssetKind": "All",
@@ -782,10 +782,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css",
       "AssetKind": "All",
@@ -799,10 +799,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css.map",
       "AssetKind": "All",
@@ -816,10 +816,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.css",
       "AssetKind": "All",
@@ -833,10 +833,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.css.map",
       "AssetKind": "All",
@@ -850,10 +850,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.min.css",
       "AssetKind": "All",
@@ -867,10 +867,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.min.css.map",
       "AssetKind": "All",
@@ -884,10 +884,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.rtl.css",
       "AssetKind": "All",
@@ -901,10 +901,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.rtl.css.map",
       "AssetKind": "All",
@@ -918,10 +918,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css",
       "AssetKind": "All",
@@ -935,10 +935,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css.map",
       "AssetKind": "All",
@@ -952,10 +952,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.bundle.js",
       "AssetKind": "All",
@@ -969,10 +969,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.bundle.js.map",
       "AssetKind": "All",
@@ -986,10 +986,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.bundle.min.js",
       "AssetKind": "All",
@@ -1003,10 +1003,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.bundle.min.js.map",
       "AssetKind": "All",
@@ -1020,10 +1020,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.esm.js",
       "AssetKind": "All",
@@ -1037,10 +1037,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.esm.js.map",
       "AssetKind": "All",
@@ -1054,10 +1054,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.esm.min.js",
       "AssetKind": "All",
@@ -1071,10 +1071,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.esm.min.js.map",
       "AssetKind": "All",
@@ -1088,10 +1088,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.js",
       "AssetKind": "All",
@@ -1105,10 +1105,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.js.map",
       "AssetKind": "All",
@@ -1122,10 +1122,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.min.js",
       "AssetKind": "All",
@@ -1139,10 +1139,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.min.js.map",
       "AssetKind": "All",
@@ -1156,10 +1156,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\bootstrap\\LICENSE",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/bootstrap/LICENSE",
       "AssetKind": "All",
@@ -1173,10 +1173,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\LICENSE"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\jquery\\dist\\jquery.js",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/jquery/dist/jquery.js",
       "AssetKind": "All",
@@ -1190,10 +1190,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery\\dist\\jquery.js"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/jquery/dist/jquery.min.js",
       "AssetKind": "All",
@@ -1207,10 +1207,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery\\dist\\jquery.min.js"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/jquery/dist/jquery.min.map",
       "AssetKind": "All",
@@ -1224,10 +1224,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery\\dist\\jquery.min.map"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\jquery\\LICENSE.txt",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/jquery/LICENSE.txt",
       "AssetKind": "All",
@@ -1241,10 +1241,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery\\LICENSE.txt"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/jquery-validation/dist/additional-methods.js",
       "AssetKind": "All",
@@ -1258,10 +1258,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/jquery-validation/dist/additional-methods.min.js",
       "AssetKind": "All",
@@ -1275,10 +1275,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/jquery-validation/dist/jquery.validate.js",
       "AssetKind": "All",
@@ -1292,10 +1292,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/jquery-validation/dist/jquery.validate.min.js",
       "AssetKind": "All",
@@ -1309,10 +1309,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/jquery-validation/LICENSE.md",
       "AssetKind": "All",
@@ -1326,10 +1326,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation\\LICENSE.md"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js",
       "AssetKind": "All",
@@ -1343,10 +1343,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js",
       "AssetKind": "All",
@@ -1360,10 +1360,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/jquery-validation-unobtrusive/LICENSE.txt",
       "AssetKind": "All",
@@ -1377,10 +1377,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap.css",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap.css",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/css/bootstrap.css",
       "AssetKind": "All",
@@ -1394,10 +1394,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap.css"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap.css.map",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap.css.map",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/css/bootstrap.css.map",
       "AssetKind": "All",
@@ -1411,10 +1411,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap.css.map"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap.min.css",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap.min.css",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/css/bootstrap.min.css",
       "AssetKind": "All",
@@ -1428,10 +1428,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap.min.css"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap.min.css.map",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap.min.css.map",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/css/bootstrap.min.css.map",
       "AssetKind": "All",
@@ -1445,10 +1445,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap.min.css.map"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap.rtl.css",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap.rtl.css",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/css/bootstrap.rtl.css",
       "AssetKind": "All",
@@ -1462,10 +1462,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap.rtl.css"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap.rtl.css.map",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap.rtl.css.map",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/css/bootstrap.rtl.css.map",
       "AssetKind": "All",
@@ -1479,10 +1479,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap.rtl.css.map"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap.rtl.min.css",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap.rtl.min.css",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/css/bootstrap.rtl.min.css",
       "AssetKind": "All",
@@ -1496,10 +1496,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap.rtl.min.css"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap.rtl.min.css.map",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap.rtl.min.css.map",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/css/bootstrap.rtl.min.css.map",
       "AssetKind": "All",
@@ -1513,10 +1513,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap.rtl.min.css.map"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-grid.css",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-grid.css",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/css/bootstrap-grid.css",
       "AssetKind": "All",
@@ -1530,10 +1530,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-grid.css"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-grid.css.map",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-grid.css.map",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/css/bootstrap-grid.css.map",
       "AssetKind": "All",
@@ -1547,10 +1547,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-grid.css.map"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-grid.min.css",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-grid.min.css",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/css/bootstrap-grid.min.css",
       "AssetKind": "All",
@@ -1564,10 +1564,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-grid.min.css"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-grid.min.css.map",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-grid.min.css.map",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/css/bootstrap-grid.min.css.map",
       "AssetKind": "All",
@@ -1581,10 +1581,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-grid.min.css.map"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-grid.rtl.css",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-grid.rtl.css",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/css/bootstrap-grid.rtl.css",
       "AssetKind": "All",
@@ -1598,10 +1598,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-grid.rtl.css"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-grid.rtl.css.map",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-grid.rtl.css.map",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/css/bootstrap-grid.rtl.css.map",
       "AssetKind": "All",
@@ -1615,10 +1615,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-grid.rtl.css.map"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-grid.rtl.min.css",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-grid.rtl.min.css",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/css/bootstrap-grid.rtl.min.css",
       "AssetKind": "All",
@@ -1632,10 +1632,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-grid.rtl.min.css"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-grid.rtl.min.css.map",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-grid.rtl.min.css.map",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/css/bootstrap-grid.rtl.min.css.map",
       "AssetKind": "All",
@@ -1649,10 +1649,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-grid.rtl.min.css.map"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-reboot.css",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-reboot.css",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/css/bootstrap-reboot.css",
       "AssetKind": "All",
@@ -1666,10 +1666,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-reboot.css"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-reboot.css.map",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-reboot.css.map",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/css/bootstrap-reboot.css.map",
       "AssetKind": "All",
@@ -1683,10 +1683,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-reboot.css.map"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-reboot.min.css",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-reboot.min.css",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/css/bootstrap-reboot.min.css",
       "AssetKind": "All",
@@ -1700,10 +1700,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-reboot.min.css"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-reboot.min.css.map",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-reboot.min.css.map",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/css/bootstrap-reboot.min.css.map",
       "AssetKind": "All",
@@ -1717,10 +1717,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-reboot.min.css.map"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-reboot.rtl.css",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-reboot.rtl.css",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/css/bootstrap-reboot.rtl.css",
       "AssetKind": "All",
@@ -1734,10 +1734,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-reboot.rtl.css"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-reboot.rtl.css.map",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-reboot.rtl.css.map",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/css/bootstrap-reboot.rtl.css.map",
       "AssetKind": "All",
@@ -1751,10 +1751,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-reboot.rtl.css.map"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-reboot.rtl.min.css",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-reboot.rtl.min.css",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/css/bootstrap-reboot.rtl.min.css",
       "AssetKind": "All",
@@ -1768,10 +1768,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-reboot.rtl.min.css"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-reboot.rtl.min.css.map",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-reboot.rtl.min.css.map",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/css/bootstrap-reboot.rtl.min.css.map",
       "AssetKind": "All",
@@ -1785,10 +1785,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-reboot.rtl.min.css.map"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-utilities.css",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-utilities.css",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/css/bootstrap-utilities.css",
       "AssetKind": "All",
@@ -1802,10 +1802,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-utilities.css"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-utilities.css.map",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-utilities.css.map",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/css/bootstrap-utilities.css.map",
       "AssetKind": "All",
@@ -1819,10 +1819,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-utilities.css.map"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-utilities.min.css",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-utilities.min.css",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/css/bootstrap-utilities.min.css",
       "AssetKind": "All",
@@ -1836,10 +1836,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-utilities.min.css"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-utilities.min.css.map",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-utilities.min.css.map",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/css/bootstrap-utilities.min.css.map",
       "AssetKind": "All",
@@ -1853,10 +1853,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-utilities.min.css.map"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-utilities.rtl.css",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-utilities.rtl.css",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/css/bootstrap-utilities.rtl.css",
       "AssetKind": "All",
@@ -1870,10 +1870,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-utilities.rtl.css"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-utilities.rtl.css.map",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-utilities.rtl.css.map",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/css/bootstrap-utilities.rtl.css.map",
       "AssetKind": "All",
@@ -1887,10 +1887,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-utilities.rtl.css.map"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-utilities.rtl.min.css",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-utilities.rtl.min.css",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/css/bootstrap-utilities.rtl.min.css",
       "AssetKind": "All",
@@ -1904,10 +1904,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-utilities.rtl.min.css"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-utilities.rtl.min.css.map",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-utilities.rtl.min.css.map",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/css/bootstrap-utilities.rtl.min.css.map",
       "AssetKind": "All",
@@ -1921,10 +1921,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\css\\bootstrap-utilities.rtl.min.css.map"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\js\\bootstrap.bundle.js",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\js\\bootstrap.bundle.js",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/js/bootstrap.bundle.js",
       "AssetKind": "All",
@@ -1938,10 +1938,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\js\\bootstrap.bundle.js"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\js\\bootstrap.bundle.js.map",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\js\\bootstrap.bundle.js.map",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/js/bootstrap.bundle.js.map",
       "AssetKind": "All",
@@ -1955,10 +1955,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\js\\bootstrap.bundle.js.map"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\js\\bootstrap.bundle.min.js",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\js\\bootstrap.bundle.min.js",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/js/bootstrap.bundle.min.js",
       "AssetKind": "All",
@@ -1972,10 +1972,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\js\\bootstrap.bundle.min.js"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\js\\bootstrap.bundle.min.js.map",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\js\\bootstrap.bundle.min.js.map",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/js/bootstrap.bundle.min.js.map",
       "AssetKind": "All",
@@ -1989,10 +1989,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\js\\bootstrap.bundle.min.js.map"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\js\\bootstrap.esm.js",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\js\\bootstrap.esm.js",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/js/bootstrap.esm.js",
       "AssetKind": "All",
@@ -2006,10 +2006,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\js\\bootstrap.esm.js"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\js\\bootstrap.esm.js.map",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\js\\bootstrap.esm.js.map",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/js/bootstrap.esm.js.map",
       "AssetKind": "All",
@@ -2023,10 +2023,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\js\\bootstrap.esm.js.map"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\js\\bootstrap.esm.min.js",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\js\\bootstrap.esm.min.js",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/js/bootstrap.esm.min.js",
       "AssetKind": "All",
@@ -2040,10 +2040,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\js\\bootstrap.esm.min.js"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\js\\bootstrap.esm.min.js.map",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\js\\bootstrap.esm.min.js.map",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/js/bootstrap.esm.min.js.map",
       "AssetKind": "All",
@@ -2057,10 +2057,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\js\\bootstrap.esm.min.js.map"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\js\\bootstrap.js",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\js\\bootstrap.js",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/js/bootstrap.js",
       "AssetKind": "All",
@@ -2074,10 +2074,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\js\\bootstrap.js"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\js\\bootstrap.js.map",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\js\\bootstrap.js.map",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/js/bootstrap.js.map",
       "AssetKind": "All",
@@ -2091,10 +2091,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\js\\bootstrap.js.map"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\js\\bootstrap.min.js",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\js\\bootstrap.min.js",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/js/bootstrap.min.js",
       "AssetKind": "All",
@@ -2108,10 +2108,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\js\\bootstrap.min.js"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\js\\bootstrap.min.js.map",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\js\\bootstrap.min.js.map",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/js/bootstrap.min.js.map",
       "AssetKind": "All",
@@ -2125,10 +2125,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\js\\bootstrap.min.js.map"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_accordion.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_accordion.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/_accordion.scss",
       "AssetKind": "All",
@@ -2142,10 +2142,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\_accordion.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_alert.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_alert.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/_alert.scss",
       "AssetKind": "All",
@@ -2159,10 +2159,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\_alert.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_badge.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_badge.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/_badge.scss",
       "AssetKind": "All",
@@ -2176,10 +2176,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\_badge.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_breadcrumb.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_breadcrumb.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/_breadcrumb.scss",
       "AssetKind": "All",
@@ -2193,10 +2193,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\_breadcrumb.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_button-group.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_button-group.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/_button-group.scss",
       "AssetKind": "All",
@@ -2210,10 +2210,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\_button-group.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_buttons.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_buttons.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/_buttons.scss",
       "AssetKind": "All",
@@ -2227,10 +2227,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\_buttons.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_card.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_card.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/_card.scss",
       "AssetKind": "All",
@@ -2244,10 +2244,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\_card.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_carousel.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_carousel.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/_carousel.scss",
       "AssetKind": "All",
@@ -2261,10 +2261,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\_carousel.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_close.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_close.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/_close.scss",
       "AssetKind": "All",
@@ -2278,10 +2278,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\_close.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_containers.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_containers.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/_containers.scss",
       "AssetKind": "All",
@@ -2295,10 +2295,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\_containers.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_dropdown.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_dropdown.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/_dropdown.scss",
       "AssetKind": "All",
@@ -2312,10 +2312,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\_dropdown.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_forms.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_forms.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/_forms.scss",
       "AssetKind": "All",
@@ -2329,10 +2329,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\_forms.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_functions.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_functions.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/_functions.scss",
       "AssetKind": "All",
@@ -2346,10 +2346,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\_functions.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_grid.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_grid.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/_grid.scss",
       "AssetKind": "All",
@@ -2363,10 +2363,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\_grid.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_helpers.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_helpers.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/_helpers.scss",
       "AssetKind": "All",
@@ -2380,10 +2380,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\_helpers.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_images.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_images.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/_images.scss",
       "AssetKind": "All",
@@ -2397,10 +2397,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\_images.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_list-group.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_list-group.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/_list-group.scss",
       "AssetKind": "All",
@@ -2414,10 +2414,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\_list-group.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_maps.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_maps.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/_maps.scss",
       "AssetKind": "All",
@@ -2431,10 +2431,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\_maps.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_mixins.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_mixins.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/_mixins.scss",
       "AssetKind": "All",
@@ -2448,10 +2448,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\_mixins.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_modal.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_modal.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/_modal.scss",
       "AssetKind": "All",
@@ -2465,10 +2465,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\_modal.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_nav.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_nav.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/_nav.scss",
       "AssetKind": "All",
@@ -2482,10 +2482,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\_nav.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_navbar.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_navbar.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/_navbar.scss",
       "AssetKind": "All",
@@ -2499,10 +2499,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\_navbar.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_offcanvas.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_offcanvas.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/_offcanvas.scss",
       "AssetKind": "All",
@@ -2516,10 +2516,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\_offcanvas.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_pagination.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_pagination.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/_pagination.scss",
       "AssetKind": "All",
@@ -2533,10 +2533,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\_pagination.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_placeholders.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_placeholders.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/_placeholders.scss",
       "AssetKind": "All",
@@ -2550,10 +2550,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\_placeholders.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_popover.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_popover.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/_popover.scss",
       "AssetKind": "All",
@@ -2567,10 +2567,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\_popover.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_progress.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_progress.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/_progress.scss",
       "AssetKind": "All",
@@ -2584,10 +2584,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\_progress.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_reboot.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_reboot.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/_reboot.scss",
       "AssetKind": "All",
@@ -2601,10 +2601,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\_reboot.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_root.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_root.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/_root.scss",
       "AssetKind": "All",
@@ -2618,10 +2618,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\_root.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_spinners.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_spinners.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/_spinners.scss",
       "AssetKind": "All",
@@ -2635,10 +2635,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\_spinners.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_tables.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_tables.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/_tables.scss",
       "AssetKind": "All",
@@ -2652,10 +2652,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\_tables.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_toasts.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_toasts.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/_toasts.scss",
       "AssetKind": "All",
@@ -2669,10 +2669,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\_toasts.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_tooltip.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_tooltip.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/_tooltip.scss",
       "AssetKind": "All",
@@ -2686,10 +2686,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\_tooltip.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_transitions.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_transitions.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/_transitions.scss",
       "AssetKind": "All",
@@ -2703,10 +2703,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\_transitions.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_type.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_type.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/_type.scss",
       "AssetKind": "All",
@@ -2720,10 +2720,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\_type.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_utilities.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_utilities.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/_utilities.scss",
       "AssetKind": "All",
@@ -2737,10 +2737,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\_utilities.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_variables.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_variables.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/_variables.scss",
       "AssetKind": "All",
@@ -2754,10 +2754,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\_variables.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_variables-dark.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\_variables-dark.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/_variables-dark.scss",
       "AssetKind": "All",
@@ -2771,10 +2771,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\_variables-dark.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\bootstrap.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\bootstrap.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/bootstrap.scss",
       "AssetKind": "All",
@@ -2788,10 +2788,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\bootstrap.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\bootstrap-grid.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\bootstrap-grid.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/bootstrap-grid.scss",
       "AssetKind": "All",
@@ -2805,10 +2805,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\bootstrap-grid.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\bootstrap-reboot.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\bootstrap-reboot.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/bootstrap-reboot.scss",
       "AssetKind": "All",
@@ -2822,10 +2822,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\bootstrap-reboot.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\bootstrap-utilities.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\bootstrap-utilities.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/bootstrap-utilities.scss",
       "AssetKind": "All",
@@ -2839,10 +2839,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\bootstrap-utilities.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\forms\\_floating-labels.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\forms\\_floating-labels.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/forms/_floating-labels.scss",
       "AssetKind": "All",
@@ -2856,10 +2856,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\forms\\_floating-labels.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\forms\\_form-check.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\forms\\_form-check.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/forms/_form-check.scss",
       "AssetKind": "All",
@@ -2873,10 +2873,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\forms\\_form-check.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\forms\\_form-control.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\forms\\_form-control.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/forms/_form-control.scss",
       "AssetKind": "All",
@@ -2890,10 +2890,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\forms\\_form-control.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\forms\\_form-range.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\forms\\_form-range.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/forms/_form-range.scss",
       "AssetKind": "All",
@@ -2907,10 +2907,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\forms\\_form-range.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\forms\\_form-select.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\forms\\_form-select.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/forms/_form-select.scss",
       "AssetKind": "All",
@@ -2924,10 +2924,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\forms\\_form-select.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\forms\\_form-text.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\forms\\_form-text.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/forms/_form-text.scss",
       "AssetKind": "All",
@@ -2941,10 +2941,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\forms\\_form-text.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\forms\\_input-group.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\forms\\_input-group.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/forms/_input-group.scss",
       "AssetKind": "All",
@@ -2958,10 +2958,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\forms\\_input-group.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\forms\\_labels.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\forms\\_labels.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/forms/_labels.scss",
       "AssetKind": "All",
@@ -2975,10 +2975,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\forms\\_labels.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\forms\\_validation.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\forms\\_validation.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/forms/_validation.scss",
       "AssetKind": "All",
@@ -2992,10 +2992,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\forms\\_validation.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\helpers\\_clearfix.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\helpers\\_clearfix.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/helpers/_clearfix.scss",
       "AssetKind": "All",
@@ -3009,10 +3009,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\helpers\\_clearfix.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\helpers\\_color-bg.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\helpers\\_color-bg.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/helpers/_color-bg.scss",
       "AssetKind": "All",
@@ -3026,10 +3026,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\helpers\\_color-bg.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\helpers\\_colored-links.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\helpers\\_colored-links.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/helpers/_colored-links.scss",
       "AssetKind": "All",
@@ -3043,10 +3043,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\helpers\\_colored-links.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\helpers\\_focus-ring.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\helpers\\_focus-ring.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/helpers/_focus-ring.scss",
       "AssetKind": "All",
@@ -3060,10 +3060,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\helpers\\_focus-ring.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\helpers\\_icon-link.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\helpers\\_icon-link.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/helpers/_icon-link.scss",
       "AssetKind": "All",
@@ -3077,10 +3077,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\helpers\\_icon-link.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\helpers\\_position.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\helpers\\_position.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/helpers/_position.scss",
       "AssetKind": "All",
@@ -3094,10 +3094,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\helpers\\_position.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\helpers\\_ratio.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\helpers\\_ratio.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/helpers/_ratio.scss",
       "AssetKind": "All",
@@ -3111,10 +3111,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\helpers\\_ratio.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\helpers\\_stacks.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\helpers\\_stacks.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/helpers/_stacks.scss",
       "AssetKind": "All",
@@ -3128,10 +3128,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\helpers\\_stacks.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\helpers\\_stretched-link.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\helpers\\_stretched-link.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/helpers/_stretched-link.scss",
       "AssetKind": "All",
@@ -3145,10 +3145,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\helpers\\_stretched-link.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\helpers\\_text-truncation.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\helpers\\_text-truncation.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/helpers/_text-truncation.scss",
       "AssetKind": "All",
@@ -3162,10 +3162,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\helpers\\_text-truncation.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\helpers\\_visually-hidden.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\helpers\\_visually-hidden.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/helpers/_visually-hidden.scss",
       "AssetKind": "All",
@@ -3179,10 +3179,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\helpers\\_visually-hidden.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\helpers\\_vr.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\helpers\\_vr.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/helpers/_vr.scss",
       "AssetKind": "All",
@@ -3196,10 +3196,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\helpers\\_vr.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_alert.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_alert.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/mixins/_alert.scss",
       "AssetKind": "All",
@@ -3213,10 +3213,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_alert.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_backdrop.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_backdrop.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/mixins/_backdrop.scss",
       "AssetKind": "All",
@@ -3230,10 +3230,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_backdrop.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_banner.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_banner.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/mixins/_banner.scss",
       "AssetKind": "All",
@@ -3247,10 +3247,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_banner.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_border-radius.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_border-radius.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/mixins/_border-radius.scss",
       "AssetKind": "All",
@@ -3264,10 +3264,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_border-radius.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_box-shadow.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_box-shadow.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/mixins/_box-shadow.scss",
       "AssetKind": "All",
@@ -3281,10 +3281,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_box-shadow.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_breakpoints.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_breakpoints.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/mixins/_breakpoints.scss",
       "AssetKind": "All",
@@ -3298,10 +3298,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_breakpoints.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_buttons.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_buttons.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/mixins/_buttons.scss",
       "AssetKind": "All",
@@ -3315,10 +3315,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_buttons.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_caret.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_caret.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/mixins/_caret.scss",
       "AssetKind": "All",
@@ -3332,10 +3332,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_caret.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_clearfix.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_clearfix.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/mixins/_clearfix.scss",
       "AssetKind": "All",
@@ -3349,10 +3349,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_clearfix.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_color-mode.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_color-mode.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/mixins/_color-mode.scss",
       "AssetKind": "All",
@@ -3366,10 +3366,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_color-mode.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_color-scheme.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_color-scheme.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/mixins/_color-scheme.scss",
       "AssetKind": "All",
@@ -3383,10 +3383,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_color-scheme.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_container.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_container.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/mixins/_container.scss",
       "AssetKind": "All",
@@ -3400,10 +3400,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_container.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_deprecate.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_deprecate.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/mixins/_deprecate.scss",
       "AssetKind": "All",
@@ -3417,10 +3417,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_deprecate.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_forms.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_forms.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/mixins/_forms.scss",
       "AssetKind": "All",
@@ -3434,10 +3434,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_forms.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_gradients.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_gradients.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/mixins/_gradients.scss",
       "AssetKind": "All",
@@ -3451,10 +3451,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_gradients.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_grid.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_grid.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/mixins/_grid.scss",
       "AssetKind": "All",
@@ -3468,10 +3468,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_grid.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_image.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_image.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/mixins/_image.scss",
       "AssetKind": "All",
@@ -3485,10 +3485,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_image.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_list-group.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_list-group.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/mixins/_list-group.scss",
       "AssetKind": "All",
@@ -3502,10 +3502,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_list-group.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_lists.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_lists.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/mixins/_lists.scss",
       "AssetKind": "All",
@@ -3519,10 +3519,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_lists.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_pagination.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_pagination.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/mixins/_pagination.scss",
       "AssetKind": "All",
@@ -3536,10 +3536,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_pagination.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_reset-text.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_reset-text.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/mixins/_reset-text.scss",
       "AssetKind": "All",
@@ -3553,10 +3553,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_reset-text.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_resize.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_resize.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/mixins/_resize.scss",
       "AssetKind": "All",
@@ -3570,10 +3570,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_resize.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_table-variants.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_table-variants.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/mixins/_table-variants.scss",
       "AssetKind": "All",
@@ -3587,10 +3587,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_table-variants.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_text-truncate.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_text-truncate.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/mixins/_text-truncate.scss",
       "AssetKind": "All",
@@ -3604,10 +3604,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_text-truncate.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_transition.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_transition.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/mixins/_transition.scss",
       "AssetKind": "All",
@@ -3621,10 +3621,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_transition.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_utilities.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_utilities.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/mixins/_utilities.scss",
       "AssetKind": "All",
@@ -3638,10 +3638,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_utilities.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_visually-hidden.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_visually-hidden.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/mixins/_visually-hidden.scss",
       "AssetKind": "All",
@@ -3655,10 +3655,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\mixins\\_visually-hidden.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\utilities\\_api.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\utilities\\_api.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/utilities/_api.scss",
       "AssetKind": "All",
@@ -3672,10 +3672,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\utilities\\_api.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\vendor\\_rfs.scss",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\lib\\twitter-bootstrap\\scss\\vendor\\_rfs.scss",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "lib/twitter-bootstrap/scss/vendor/_rfs.scss",
       "AssetKind": "All",
@@ -3689,10 +3689,44 @@
       "OriginalItemSpec": "wwwroot\\lib\\twitter-bootstrap\\scss\\vendor\\_rfs.scss"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\ProductImages\\41dba0b1b58384623f6ad725a090cc01.jpg",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\ProductImages\\0a64f39c2c580704e917ce6f0f4108b3.jpg",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "BasePath": "_content/E-Commmerce",
+      "RelativePath": "ProductImages/0a64f39c2c580704e917ce6f0f4108b3.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\ProductImages\\0a64f39c2c580704e917ce6f0f4108b3.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\ProductImages\\262-2629494_hoodie-mockup-example-image-sports-hoodies-mockup-free.png",
+      "SourceId": "E-Commmerce",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "BasePath": "_content/E-Commmerce",
+      "RelativePath": "ProductImages/262-2629494_hoodie-mockup-example-image-sports-hoodies-mockup-free.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\ProductImages\\262-2629494_hoodie-mockup-example-image-sports-hoodies-mockup-free.png"
+    },
+    {
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\ProductImages\\41dba0b1b58384623f6ad725a090cc01.jpg",
+      "SourceId": "E-Commmerce",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "ProductImages/41dba0b1b58384623f6ad725a090cc01.jpg",
       "AssetKind": "All",
@@ -3706,10 +3740,27 @@
       "OriginalItemSpec": "wwwroot\\ProductImages\\41dba0b1b58384623f6ad725a090cc01.jpg"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\ProductImages\\81Et9yuqjcL.jpg",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\ProductImages\\6305ba9cdb6178455d0e9ab7_iPhone 11 main image.png",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "BasePath": "_content/E-Commmerce",
+      "RelativePath": "ProductImages/6305ba9cdb6178455d0e9ab7_iPhone 11 main image.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\ProductImages\\6305ba9cdb6178455d0e9ab7_iPhone 11 main image.png"
+    },
+    {
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\ProductImages\\81Et9yuqjcL.jpg",
+      "SourceId": "E-Commmerce",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "ProductImages/81Et9yuqjcL.jpg",
       "AssetKind": "All",
@@ -3723,10 +3774,10 @@
       "OriginalItemSpec": "wwwroot\\ProductImages\\81Et9yuqjcL.jpg"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\ProductImages\\81lrfL9cgaL._AC_UF1000,1000_QL80_.jpg",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\ProductImages\\81lrfL9cgaL._AC_UF1000,1000_QL80_.jpg",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "ProductImages/81lrfL9cgaL._AC_UF1000,1000_QL80_.jpg",
       "AssetKind": "All",
@@ -3740,10 +3791,27 @@
       "OriginalItemSpec": "wwwroot\\ProductImages\\81lrfL9cgaL._AC_UF1000,1000_QL80_.jpg"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\ProductImages\\ce0c7785438b8f59be044c255308a447.png_720x720q80.png",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\ProductImages\\blank-white-hoodie-mockup-ideal-for-branding-projects-psd.png",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "BasePath": "_content/E-Commmerce",
+      "RelativePath": "ProductImages/blank-white-hoodie-mockup-ideal-for-branding-projects-psd.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\ProductImages\\blank-white-hoodie-mockup-ideal-for-branding-projects-psd.png"
+    },
+    {
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\ProductImages\\ce0c7785438b8f59be044c255308a447.png_720x720q80.png",
+      "SourceId": "E-Commmerce",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "ProductImages/ce0c7785438b8f59be044c255308a447.png_720x720q80.png",
       "AssetKind": "All",
@@ -3757,10 +3825,10 @@
       "OriginalItemSpec": "wwwroot\\ProductImages\\ce0c7785438b8f59be044c255308a447.png_720x720q80.png"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\ProductImages\\daniel-korpai-hbTKIbuMmBI-unsplash.jpg",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\ProductImages\\daniel-korpai-hbTKIbuMmBI-unsplash.jpg",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "ProductImages/daniel-korpai-hbTKIbuMmBI-unsplash.jpg",
       "AssetKind": "All",
@@ -3774,10 +3842,10 @@
       "OriginalItemSpec": "wwwroot\\ProductImages\\daniel-korpai-hbTKIbuMmBI-unsplash.jpg"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\ProductImages\\Defualt.png",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\ProductImages\\Defualt.png",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "ProductImages/Defualt.png",
       "AssetKind": "All",
@@ -3791,10 +3859,27 @@
       "OriginalItemSpec": "wwwroot\\ProductImages\\Defualt.png"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\ProductImages\\goal---web-two-way-split--bf53cc91-644a-42fb-b55c-f350c830a2e3.jpeg",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\ProductImages\\duck.png",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "BasePath": "_content/E-Commmerce",
+      "RelativePath": "ProductImages/duck.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\ProductImages\\duck.png"
+    },
+    {
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\ProductImages\\goal---web-two-way-split--bf53cc91-644a-42fb-b55c-f350c830a2e3.jpeg",
+      "SourceId": "E-Commmerce",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "ProductImages/goal---web-two-way-split--bf53cc91-644a-42fb-b55c-f350c830a2e3.jpeg",
       "AssetKind": "All",
@@ -3808,10 +3893,44 @@
       "OriginalItemSpec": "wwwroot\\ProductImages\\goal---web-two-way-split--bf53cc91-644a-42fb-b55c-f350c830a2e3.jpeg"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\ProductImages\\lenovo-laptop-thinkpad-l15-gen-2-15-amd-subseries-hero.png",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\ProductImages\\Ip15.png",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "BasePath": "_content/E-Commmerce",
+      "RelativePath": "ProductImages/Ip15.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\ProductImages\\Ip15.png"
+    },
+    {
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\ProductImages\\iphone15-pro.png",
+      "SourceId": "E-Commmerce",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "BasePath": "_content/E-Commmerce",
+      "RelativePath": "ProductImages/iphone15-pro.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\ProductImages\\iphone15-pro.png"
+    },
+    {
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\ProductImages\\lenovo-laptop-thinkpad-l15-gen-2-15-amd-subseries-hero.png",
+      "SourceId": "E-Commmerce",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "ProductImages/lenovo-laptop-thinkpad-l15-gen-2-15-amd-subseries-hero.png",
       "AssetKind": "All",
@@ -3825,10 +3944,27 @@
       "OriginalItemSpec": "wwwroot\\ProductImages\\lenovo-laptop-thinkpad-l15-gen-2-15-amd-subseries-hero.png"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\ProductImages\\photo_9804de1e-a58e-451d-a950-cf1cc1b85b82.jpg",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\ProductImages\\Mindset-Book-Personal-Growth-Pathway-PNG.png",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "BasePath": "_content/E-Commmerce",
+      "RelativePath": "ProductImages/Mindset-Book-Personal-Growth-Pathway-PNG.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\ProductImages\\Mindset-Book-Personal-Growth-Pathway-PNG.png"
+    },
+    {
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\ProductImages\\photo_9804de1e-a58e-451d-a950-cf1cc1b85b82.jpg",
+      "SourceId": "E-Commmerce",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "ProductImages/photo_9804de1e-a58e-451d-a950-cf1cc1b85b82.jpg",
       "AssetKind": "All",
@@ -3842,10 +3978,27 @@
       "OriginalItemSpec": "wwwroot\\ProductImages\\photo_9804de1e-a58e-451d-a950-cf1cc1b85b82.jpg"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\ProductImages\\shopping-cart.png",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\ProductImages\\pngtree-blank-white-hoodie-mockup-perfect-for-design-presentations-and-branding-png-image_20507989.png",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "BasePath": "_content/E-Commmerce",
+      "RelativePath": "ProductImages/pngtree-blank-white-hoodie-mockup-perfect-for-design-presentations-and-branding-png-image_20507989.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\ProductImages\\pngtree-blank-white-hoodie-mockup-perfect-for-design-presentations-and-branding-png-image_20507989.png"
+    },
+    {
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\ProductImages\\shopping-cart.png",
+      "SourceId": "E-Commmerce",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "ProductImages/shopping-cart.png",
       "AssetKind": "All",
@@ -3859,10 +4012,10 @@
       "OriginalItemSpec": "wwwroot\\ProductImages\\shopping-cart.png"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\ProductImages\\XCM_Manual_1624674_5856194_379x304_1X._SY304_CB596011805_.jpg",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\ProductImages\\XCM_Manual_1624674_5856194_379x304_1X._SY304_CB596011805_.jpg",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "ProductImages/XCM_Manual_1624674_5856194_379x304_1X._SY304_CB596011805_.jpg",
       "AssetKind": "All",
@@ -3876,10 +4029,10 @@
       "OriginalItemSpec": "wwwroot\\ProductImages\\XCM_Manual_1624674_5856194_379x304_1X._SY304_CB596011805_.jpg"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\shopping-bag.png",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\shopping-bag.png",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "shopping-bag.png",
       "AssetKind": "All",
@@ -3893,10 +4046,10 @@
       "OriginalItemSpec": "wwwroot\\shopping-bag.png"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\shopping-cart.png",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\shopping-cart.png",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "shopping-cart.png",
       "AssetKind": "All",
@@ -3910,10 +4063,10 @@
       "OriginalItemSpec": "wwwroot\\shopping-cart.png"
     },
     {
-      "Identity": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\UserProfileImages\\Defualt.jpg",
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\UserProfileImages\\Defualt.jpg",
       "SourceId": "E-Commmerce",
       "SourceType": "Discovered",
-      "ContentRoot": "E:\\Projects\\Web\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
       "BasePath": "_content/E-Commmerce",
       "RelativePath": "UserProfileImages/Defualt.jpg",
       "AssetKind": "All",
@@ -3925,6 +4078,40 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\UserProfileImages\\Defualt.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\UserProfileImages\\photo_2022-01-14_11-42-00.jpg",
+      "SourceId": "E-Commmerce",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "BasePath": "_content/E-Commmerce",
+      "RelativePath": "UserProfileImages/photo_2022-01-14_11-42-00.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\UserProfileImages\\photo_2022-01-14_11-42-00.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\UserProfileImages\\photo_2025-09-16_17-13-10.jpg",
+      "SourceId": "E-Commmerce",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\SOEUM SAVY\\source\\repos\\E-Commmerce\\E-Commmerce\\wwwroot\\",
+      "BasePath": "_content/E-Commmerce",
+      "RelativePath": "UserProfileImages/photo_2025-09-16_17-13-10.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\UserProfileImages\\photo_2025-09-16_17-13-10.jpg"
     }
   ]
 }

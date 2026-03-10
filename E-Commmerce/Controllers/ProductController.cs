@@ -133,6 +133,7 @@ namespace E_Commmerce.Controllers
             return View(ProductVm);
         }
 
+
         [HttpPost]
         public IActionResult Edit(ProductViewModel model)
         {
@@ -146,11 +147,33 @@ namespace E_Commmerce.Controllers
                     CategoryId = model.CategoryId,
                     Category = _categoryRepository.GetbyId((int)model.CategoryId!)
                 };
-                _productRepository.Update(model.Id,product);
-                return RedirectToAction("Index");
+                _productRepository.Update(model.Id, product);
+                return Json(new { success = true }); // ← return JSON, not redirect
             }
-            return View(model);
+            ViewBag.Categories = CategoryDropDownList(_categoryRepository.GetAll!);
+            return PartialView("Edit", model); // ← return partial with errors
         }
+
+        /* [HttpPost]
+         public IActionResult Edit(ProductViewModel model)
+         {
+             if (ModelState.IsValid)
+             {
+                 var product = new Product()
+                 {
+                     Name = model.Name,
+                     Price = model.Price,
+                     Description = model.Description,
+                     CategoryId = model.CategoryId,
+                     Category = _categoryRepository.GetbyId((int)model.CategoryId!)
+                 };
+                 _productRepository.Update(model.Id,product);
+                 return RedirectToAction("Index");
+             }
+             *//*return View(model);*//*
+
+             return PartialView("_EditProductPartial", model);
+         }*/
 
 
         [HttpPost]
